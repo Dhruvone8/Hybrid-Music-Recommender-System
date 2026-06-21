@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+plotly
+requests
+python-dotenv
+spotipy
+joblib
+scipy
+implicit
+scikit-learn
+rapidfuzz
