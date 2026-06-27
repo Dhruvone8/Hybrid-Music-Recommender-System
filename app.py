@@ -633,6 +633,10 @@ if st.session_state['app_started']:
                 st.session_state['track_name'] = chosen_track
                 st.session_state['artist_name'] = chosen_artist
                 st.session_state['last_history_selection'] = selected_song
+        else:
+            st.info("This persona has no listening history. Please use search or enter manually.")
+            st.session_state['track_name'] = ""
+            st.session_state['artist_name'] = ""
 
     elif seed_source == "Search Entire Database 🔍":
         all_tracks = get_all_tracks()
